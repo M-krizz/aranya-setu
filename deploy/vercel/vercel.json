@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "mkdir -p public && printf 'User-agent: *\\nDisallow: /\\n' > public/robots.txt",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "https://aranyasetu-mkrizz.centralindia.cloudapp.azure.com/:path*"
+    }
+  ]
+}
