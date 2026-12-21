@@ -8,5 +8,12 @@
       "source": "/:path*",
       "destination": "https://aranyasetu-mkrizz.centralindia.cloudapp.azure.com/:path*"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/login",
+      "permanent": false
+    }
   ]
 }
