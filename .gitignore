@@ -1,0 +1,43 @@
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.local-tools/
+tmp/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Local OCR models and runtime artifacts
+uploads/
+private_uploads/
+backups/
+*.db
+/models/
+.paddleocr/
+
+# Coverage, logs, and editor/OS files
+.coverage
+htmlcov/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Git worktrees
+.worktrees/
+
+# Local visual brainstorming sessions
+.superpowers/
+
+# Local database inspection exports
+db_all_tables_5_rows.md

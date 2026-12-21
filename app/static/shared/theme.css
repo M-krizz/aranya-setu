@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  --paper-50: #ffffff;
+  --paper-100: #f7f5f2;
+  --paper-200: #efece7;
+  --ink-900: #272621;
+  --ink-700: #3f3b35;
+  --ink-600: #514b43;
+  --ink-500: #665e54;
+  --accent-900: #522b20;
+  --accent-800: #673929;
+  --accent-700: #814631;
+  --accent-600: #8b4e37;
+  --accent-500: #9d654d;
+  --accent-100: #faeee7;
+  --accent-rule: #e6cbbc;
+  --dark-900: #1c2026;
+  --dark-800: #262b32;
+  --dark-700: #363d46;
+  --dark-rule: #7e8794;
+  --on-dark: #f9fafc;
+  --on-dark-muted: #c7cdd6;
+  --focus-600: #87503a;
+  --focus-light: #f4c5ae;
+  --warning-700: #835215;
+  --warning-100: #fff5e4;
+  --danger-700: #9a2623;
+  --danger-100: #fff0e9;
+  --rule: #e3dcd3;
+  --rule-strong: #8e8275;
+  --radius-sm: .625rem;
+  --radius-md: .875rem;
+  --radius-lg: 1.25rem;
+  --shadow-1: 0 1px 3px #2726210d;
+  --shadow-2: 0 6px 22px #27262112, 0 2px 4px #27262109;
+  --shadow-3: 0 16px 40px #2726211a, 0 3px 6px #2726210a;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --motion-quick: 160ms;
+  --motion-ui: 220ms;
+  --motion-reveal: 320ms;
+  --motion-hero: 480ms;
+  --control-transition: color var(--motion-ui) var(--ease),
+    background-color var(--motion-ui) var(--ease), border-color var(--motion-ui) var(--ease),
+    box-shadow var(--motion-ui) var(--ease), opacity var(--motion-quick) var(--ease);
+
+  /* Existing workspace controls and map highlights use these token names. */
+  --green-900: var(--ink-900);
+  --green-800: var(--accent-800);
+  --green-700: var(--accent-700);
+  --green-600: var(--accent-600);
+  --green-500: var(--accent-500);
+  --green-100: var(--accent-100);
+}

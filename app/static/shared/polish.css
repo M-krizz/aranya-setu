@@ -1,0 +1,78 @@
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body { accent-color: var(--accent-700); }
+::selection { color: var(--accent-900); background: var(--accent-100); }
+
+:is(button, .primary-action, .secondary-action, input, select, textarea, summary) {
+  transition: var(--control-transition);
+}
+:is(input:not([type="checkbox"], [type="radio"]), select, textarea, .primary-action, .secondary-action, .context-filter-toggle) {
+  border-radius: var(--radius-sm);
+}
+:is(input, select, textarea):hover:not(:disabled) { border-color: var(--accent-500); }
+:is(input, select, textarea):focus-visible {
+  border-color: var(--focus-600);
+  box-shadow: 0 0 0 3px var(--accent-100);
+}
+.primary-action { box-shadow: var(--shadow-1); }
+.primary-action:hover:not(:disabled) { background: var(--accent-800); box-shadow: var(--shadow-2); }
+.primary-action:active:not(:disabled) { background: var(--accent-900); }
+:is(.secondary-action, .context-filter-toggle, .panel-link):hover:not(:disabled) { background: var(--accent-100); border-color: var(--accent-500); }
+.brand-emblem { border-radius: .7rem; }
+.brand-emblem img, .refresh-action img { filter: grayscale(1); }
+
+.workspace-title h1 { color: var(--ink-900); font: 800 clamp(2rem, 3vw, 3rem)/1.1 "Public Sans", system-ui, sans-serif; letter-spacing: -.055em; }
+.workspace-title p { max-width: 65ch; }
+.workspace-title p:not(.eyebrow) { line-height: 1.5; }
+.workspace-heading-actions { flex-wrap: wrap; }
+.portal-heading-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.portal-heading-actions > * { display: inline-grid; place-items: center; }
+.staff-tabs button { border-radius: var(--radius-sm); }
+
+:is(.overview-alert, .priority-briefing, .analytics-panel, .queue-sheet, .summary-ledger, .status-ledger,
+  .case-info-card, .context-filter-panel, .case-ledger, .map-sheet, .tool-sheet, .result-sheet, .recommendation-sheet,
+  .report-sheet, .print-guidance, .portal-card, .profile-prompt, .plot-details, .map-card, .metric-tile,
+  .saved-card, .upload-card, .document-overlay-dialog) {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
+}
+.section-bar, .mis-panel-heading { border-radius: calc(var(--radius-md) - 1px) calc(var(--radius-md) - 1px) 0 0; }
+.mis-panel-heading, .mis-panel-heading.priority-heading {
+  min-height: 3.25rem;
+  padding-inline: 1rem;
+  color: var(--ink-900);
+  background: var(--paper-100);
+  border-bottom: 1px solid var(--rule);
+}
+.mis-panel-heading > span, .mis-panel-heading > div > span { font-size: .9375rem; letter-spacing: 0; text-transform: none; }
+.mis-panel-heading small, .mis-panel-heading > div > small { color: var(--ink-500); }
+.priority-briefing .priority-item strong { font-size: .875rem; }
+.overview-alert { border-left: 3px solid var(--warning-700); }
+.panel-link { border-color: var(--rule); border-radius: var(--radius-sm); }
+.bar-track, .coverage-track, .status-composition { border-radius: 999px; }
+
+table { border-collapse: separate; border-spacing: 0; }
+thead th { position: sticky; top: 0; z-index: 1; background: var(--paper-100); border-bottom: 1px solid var(--rule); }
+tbody tr { transition: background-color var(--motion-quick) var(--ease); }
+tbody tr:hover { background: var(--paper-100); }
+
+.leaflet-container { font-family: inherit; }
+.leaflet-bar { border: 0 !important; box-shadow: var(--shadow-2) !important; border-radius: var(--radius-sm) !important; overflow: hidden; }
+main[tabindex="-1"]:focus, main:focus:not(:focus-visible) { outline: 0; }
+
+@media (max-width: 760px) {
+  .workspace-title:not(:has(.portal-heading-actions)) { flex-wrap: wrap; }
+  :is(.map-workspace, .asset-workspace, .planner-layout, .report-grid) { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(.workspace-panel, .portal-section):not([hidden]) { animation: panel-in var(--motion-reveal) var(--ease) both; }
+  @keyframes panel-in { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .primary-action { transition: var(--control-transition), transform var(--motion-quick) var(--ease); }
+  .primary-action:hover:not(:disabled) { transform: translateY(-1px); }
+  .primary-action:active:not(:disabled) { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
